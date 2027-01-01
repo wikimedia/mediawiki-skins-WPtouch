@@ -2,10 +2,11 @@
 	"@metadata": {
 		"authors": [
 			"FarsiNevis",
+			"LProfo",
 			"Reza1615"
 		]
 	},
 	"wptouch-desc": "پوسته‌ای ساده برای دستگاه‌های همراه",
-	"wptouch-noscript-body": "جاوا اسکریپت غیر فعال است.\nآن را در <em>Settings</em><br /> فعال کنید تا وبگاه، قابل مشاهده شود.",
+	"wptouch-noscript-body": "جاوا اسکریپت غیرفعال است.\nآن را در <em>Settings</em><br /> فعال کنید تا وبگاه، قابل مشاهده شود.",
 	"wptouch-noscript-title": "توجه"
 }
